@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ardifm04.github.io/Freda-Applicator-/sitemap.xml
